@@ -12,6 +12,12 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Aurelia Vale — Lantern Roads: an open-world game of lantern-lit roads,
+// villages, quests and wandering spirits, built for the make.fun contest.
+const GAME_TITLE = 'Aurelia Vale — Lantern Roads';
+const GAME_TAGLINE = 'An open world of lantern roads, villages and quiet magic.';
+console.log(`[entry] ${GAME_TITLE}: ${GAME_TAGLINE}`);
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
